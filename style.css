@@ -292,3 +292,8 @@ footer > p { grid-column: 1 / -1; align-self: end; color: #62656a; font-size: 10
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+.choice.selected {
+  border-color: currentColor;
+  background: rgba(255, 255, 255, 0.08);
+}

@@ -102,6 +102,7 @@ function renderDecision(index) {
   choiceB.textContent = item.b;
   document.querySelector("#currentDecision").textContent = index + 1;
   document.querySelector("#decisionLabel").textContent = `Karar ${String(index + 1).padStart(2, "0")} / 04`;
+  document.querySelectorAll(".choice").forEach((btn) => btn.classList.remove("selected"));
   decisionResult.hidden = true;
   barA.style.width = "0";
   barB.style.width = "0";
@@ -109,6 +110,9 @@ function renderDecision(index) {
 
 document.querySelectorAll(".choice").forEach((choice) => {
   choice.addEventListener("click", () => {
+    document.querySelectorAll(".choice").forEach((btn) => btn.classList.remove("selected"));
+    choice.classList.add("selected");
+
     const item = decisions[decisionIndex];
     percentA.textContent = `${item.percentA}%`;
     percentB.textContent = `${item.percentB}%`;
@@ -219,16 +223,17 @@ async function loadSiteConfig() {
   const githubLink = document.querySelector(".profile-github");
   const linkedinLink = document.querySelector(".profile-linkedin");
 
-  if (config.github) {
+  if (config.github && githubLink) {
     githubLink.href = config.github;
     githubLink.hidden = false;
   }
-  if (config.linkedin) {
+  if (config.linkedin && linkedinLink) {
     linkedinLink.href = config.linkedin;
     linkedinLink.hidden = false;
   }
   if (config.canonicalUrl) {
-    document.querySelector('link[rel="canonical"]').href = config.canonicalUrl;
+    const canonical = document.querySelector('link[rel="canonical"]');
+    if (canonical) canonical.href = config.canonicalUrl;
   }
 }
 
