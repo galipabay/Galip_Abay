@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#090a0c"/>
+  <circle cx="1010" cy="120" r="220" fill="none" stroke="#292b30" stroke-width="2"/>
+  <circle cx="1010" cy="120" r="150" fill="none" stroke="#292b30" stroke-width="2"/>
+  <text x="90" y="285" fill="#f4f3ef" font-family="Arial,sans-serif" font-size="92" font-weight="700">GALIP ABAY</text>
+  <text x="94" y="370" fill="#ff6b1a" font-family="Arial,sans-serif" font-size="54" font-weight="700">Dijital Ürün Geliştirici</text>
+  <text x="94" y="430" fill="#9a9da4" font-family="Arial,sans-serif" font-size="24">Fikirden çalışan ürüne.</text>
+  <text x="1060" y="560" fill="#ff6b1a" font-family="Arial,sans-serif" font-size="54" font-weight="700">GA.</text>
+</svg>

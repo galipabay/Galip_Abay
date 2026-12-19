@@ -1,0 +1,62 @@
+[
+  {
+    "id": "armforge",
+    "number": "01",
+    "category": "tool",
+    "categoryLabel": "Backend / ERP",
+    "title": "ARMForge",
+    "description": "ASP.NET Core (.NET 8) ile ölçeklenebilir modüler bir ERP backend API.",
+    "detail": "Modüler domain yapısı, EF Core ve PostgreSQL ile ilişkisel veri modelleri, rol tabanlı yetkilendirme ve genişletilebilir kurumsal modül mimarisi.",
+    "tags": ["C#", ".NET 8", "ASP.NET Core", "EF Core", "PostgreSQL"],
+    "live": "",
+    "github": ""
+  },
+  {
+    "id": "course-exemption",
+    "number": "02",
+    "category": "web",
+    "categoryLabel": "Web / Kurumsal",
+    "title": "Course Exemption System",
+    "description": "Erzurum Teknik Üniversitesi'ne yönelik iş birliğiyle geliştirilen ders muafiyet sistemi.",
+    "detail": "Üç kişilik ekipte takım lideri ve backend geliştirici olarak proje hedeflerini koordine ettim; veritabanı entegrasyonu, iş kuralları, kullanıcı arayüzü ve performans odaklı yapı geliştirdim.",
+    "tags": ["C#", ".NET", "SQL", "Frontend", "Team Leadership"],
+    "live": "",
+    "github": ""
+  },
+  {
+    "id": "mydrone",
+    "number": "03",
+    "category": "web",
+    "categoryLabel": "Web / E-Ticaret",
+    "title": "MyDrone",
+    "description": "İHA kullanıcıları ve satıcıları için yönetim ve satın alma özellikleri sunan ASP.NET Core uygulaması.",
+    "detail": ".NET 7 Razor Pages ile kayıt, giriş, hesap yönetimi, ilan listeleme ve rol tabanlı erişim sağlayan responsive bir platform.",
+    "tags": ["C#", ".NET 7", "ASP.NET Core", "Razor Pages", "Authentication"],
+    "live": "",
+    "github": ""
+  },
+  {
+    "id": "data-mining",
+    "number": "04",
+    "category": "ai",
+    "categoryLabel": "Veri Bilimi / Yapay Zekâ",
+    "title": "Sağlık Veri Madenciliği",
+    "description": "Sağlık verileri üzerinde sınıflandırma, kümeleme ve anomali tespiti analizi.",
+    "detail": "Veri temizleme ve ön işleme süreçlerini yönettim, çeşitli makine öğrenmesi algoritmalarını test edip en iyi modeli seçtim ve kapsamlı rapor hazırladım.",
+    "tags": ["Python", "Machine Learning", "Classification", "Clustering", "Anomaly Detection"],
+    "live": "",
+    "github": ""
+  },
+  {
+    "id": "mobile-game",
+    "number": "05",
+    "category": "tool",
+    "categoryLabel": "Oyun / Mobil",
+    "title": "Unity Mobile Game",
+    "description": "Unity ile geliştirilen kullanıcı dostu mobil oyun ve temel oyun mekanikleri.",
+    "detail": "Arayüz tasarımını, çekirdek oyun mekaniklerini, test sürecini ve hata ayıklamayı geliştirme yaşam döngüsünün tamamında yönettim.",
+    "tags": ["Unity", "C#", "Game Development", "UI", "Testing"],
+    "live": "",
+    "github": ""
+  }
+]
