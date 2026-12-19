@@ -1,10 +1,24 @@
-# Kişisel Portföy
+# Galip Abay — Kişisel Portföy
 
-Bu site GitHub Pages üzerinde saf HTML, CSS ve JavaScript ile çalışır.
+Bilgisayar Mühendisi & .NET Geliştirici olarak projelerimi, teknik yaklaşımımı ve iletişim bilgilerimi sergilediğim kişisel web sitem.
 
-## Yeni proje eklemek
+🔗 **Canlı Site:** [galipabay.github.io/Galip_Abay](https://galipabay.github.io/Galip_Abay/)
 
-`projects.json` dosyasında yeni bir nesne ekleyin:
+## Öne Çıkan Özellikler
+- Modern, karanlık temalı ve mobil uyumlu (responsive) arayüz
+- Kategori filtrelemeli (`Tümü`, `Web`, `Yapay Zekâ`, `Araçlar`) ve detay pencereli (modal) proje vitrini
+- Etkileşimli **Karar Anları** modülü
+- `projects.json` ve `site-config.json` ile kolay içerik yönetimi
+- Tek tıkla e-posta kopyalama ve doğrudan `cv.pdf` indirme
+
+## Kullanılan Teknolojiler
+- **HTML5 / CSS3 / Vanilla JavaScript**
+- **GitHub Pages** (Barındırma)
+
+## İçerik Yönetimi (Geliştirici Notları)
+
+### Yeni Proje Eklemek
+`projects.json` dosyasına aşağıdaki formatta yeni bir nesne eklemen yeterlidir:
 
 ```json
 {
@@ -17,17 +31,5 @@ Bu site GitHub Pages üzerinde saf HTML, CSS ve JavaScript ile çalışır.
   "detail": "Detay penceresinde görünen açıklama.",
   "tags": ["C#", ".NET", "PostgreSQL"],
   "live": "https://...",
-  "github": "https://github.com/kullanici/proje"
+  "github": "[https://github.com/kullanici/proje](https://github.com/kullanici/proje)"
 }
-```
-
-Geçerli kategori değerleri: `web`, `ai`, `tool`.
-
-Boş demo veya GitHub bağlantıları modalda gizlenir. Yeni proje ekledikten sonra dosyayı commit/push etmek yeterlidir.
-
-## Profil ve CV
-
-- Profil bilgileri: `site-config.json`
-- CV dosyası: `cv.pdf`
-- Sosyal medya bağlantıları yoksa `github` ve `linkedin` alanlarını boş bırakın.
-- İletişim bilgileri CV'deki gerçek adres üzerinden güncellenmiştir.
